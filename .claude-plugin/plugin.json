@@ -1,0 +1,8 @@
+{
+  "name": "tender-lifecycle",
+  "description": "Create, float, and evaluate NIT/Open Tenders (Two-Bid System) in full compliance with GFR 2017, CVC guidelines, Make in India Order, MSME preferences, Labour Codes (2025-26), and all applicable statutory laws.",
+  "version": "1.0.0",
+  "author": {
+    "name": "P. Somasundaram"
+  }
+}

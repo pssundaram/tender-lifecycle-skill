@@ -1,0 +1,20 @@
+{
+  "name": "tender-lifecycle-marketplace",
+  "description": "AI skill marketplace for creating, floating, and evaluating NIT/Open Tenders (Two-Bid System) in full compliance with GFR 2017, CVC guidelines, Make in India, MSME preferences, and latest Labour Codes.",
+  "owner": {
+    "name": "P. Somasundaram",
+    "url": "https://github.com/pssundaram"
+  },
+  "plugins": [
+    {
+      "name": "tender-lifecycle",
+      "description": "Create, float, and evaluate NIT/Open Tenders (Two-Bid System) in full compliance with GFR 2017, CVC guidelines, Make in India Order, MSME preferences, Labour Codes (2025-26), and all applicable statutory laws. Covers Creator, Floater, and Technical + Financial Evaluator roles.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./"],
+      "category": "productivity",
+      "tags": ["tender", "procurement", "GFR", "BSNL", "legal", "evaluation", "NIT"],
+      "version": "1.0.0"
+    }
+  ]
+}
