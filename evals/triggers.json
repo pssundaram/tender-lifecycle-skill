@@ -1,0 +1,10 @@
+{
+  "skill": "tender-lifecycle",
+  "test_cases": [
+    {"input": "Create NIT for open two-bid tender", "should_trigger": true},
+    {"input": "Evaluate technical bids of the tender", "should_trigger": true},
+    {"input": "What is the weather today", "should_trigger": false},
+    {"input": "Float the tender on CPPP", "should_trigger": true},
+    {"input": "Write a poem about tenders", "should_trigger": false}
+  ]
+}

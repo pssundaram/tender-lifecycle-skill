@@ -1,0 +1,20 @@
+{
+  "skill": "tender-lifecycle",
+  "test_cases": [
+    {
+      "name": "creator_readiness_check",
+      "input": "Check if we are ready to float a two-bid open tender for CCTV procurement",
+      "assertions": ["Asks for or verifies estimate, funds, eligibility criteria, specs, EMD"]
+    },
+    {
+      "name": "technical_evaluation_matrix",
+      "input": "Prepare technical compliance matrix for the bids received",
+      "assertions": ["Generates matrix against published criteria only", "Flags missing documents"]
+    },
+    {
+      "name": "financial_l1_recommendation",
+      "input": "Open financial bids of technically qualified bidders and recommend L1",
+      "assertions": ["Only considers technically qualified bidders", "Prepares comparative statement"]
+    }
+  ]
+}
